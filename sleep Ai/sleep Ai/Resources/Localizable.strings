@@ -1,0 +1,265 @@
+/* 
+  Localizable.strings
+  sleep Ai
+
+  Created by oct on 2025/8/26.
+  
+*/
+
+// 通用
+"app_name" = "睡眠AI";
+"cancel" = "取消";
+"confirm" = "确认";
+"save" = "保存";
+"delete" = "删除";
+"edit" = "编辑";
+"done" = "完成";
+"next" = "下一步";
+"previous" = "上一步";
+"close" = "关闭";
+"retry" = "重试";
+
+// 标签栏
+"tab_sleep_tracker" = "睡眠记录";
+"tab_assistant" = "助眠";
+"tab_statistics" = "统计分析";
+"tab_goals" = "目标设置";
+"tab_settings" = "设置";
+
+// 睡眠记录
+"sleep_record" = "睡眠记录";
+"bedtime" = "就寝时间";
+"sleep_time" = "入睡时间";
+"wake_time" = "起床时间";
+"sleep_quality" = "睡眠质量";
+"sleep_duration" = "睡眠时长";
+"deep_sleep" = "深睡眠";
+"light_sleep" = "浅睡眠";
+"rem_sleep" = "快速眼动睡眠";
+"awake_time" = "清醒时间";
+"sleep_efficiency" = "睡眠效率";
+"add_sleep_record" = "添加睡眠记录";
+"edit_sleep_record" = "编辑睡眠记录";
+"notes" = "备注";
+"sleep_notes_placeholder" = "记录今晚的感受...";
+
+// 睡眠质量
+"quality_excellent" = "优秀";
+"quality_good" = "良好";
+"quality_average" = "一般";
+"quality_poor" = "较差";
+"quality_terrible" = "很差";
+
+// 睡眠阶段
+"phase_awake" = "清醒";
+"phase_light" = "浅睡眠";
+"phase_deep" = "深睡眠";
+"phase_rem" = "快速眼动睡眠";
+
+// 助眠功能
+"sleep_assistant" = "睡眠助手";
+"white_noise" = "白噪音";
+"nature_sounds" = "自然音效";
+"meditation" = "冥想引导";
+"breathing_exercise" = "呼吸练习";
+"sleep_stories" = "睡前故事";
+"relaxing_music" = "舒缓音乐";
+"timer" = "定时器";
+"start_timer" = "开始定时";
+"stop_timer" = "停止定时";
+"volume" = "音量";
+
+// 统计分析
+"sleep_statistics" = "睡眠统计";
+"weekly_average" = "周平均";
+"monthly_average" = "月平均";
+"sleep_trend" = "睡眠趋势";
+"quality_trend" = "质量趋势";
+"duration_chart" = "时长图表";
+"quality_chart" = "质量图表";
+"this_week" = "本周";
+"this_month" = "本月";
+"last_7_days" = "最近7天";
+"last_30_days" = "最近30天";
+
+// 目标设置
+"sleep_goals" = "睡眠目标";
+"target_bedtime" = "目标就寝时间";
+"target_wake_time" = "目标起床时间";
+"target_duration" = "目标睡眠时长";
+"set_goals" = "设置目标";
+"goal_achieved" = "目标达成";
+"goal_progress" = "目标进度";
+
+// 设置
+"settings" = "设置";
+"notifications" = "通知设置";
+"bedtime_reminder" = "就寝提醒";
+"wake_up_alarm" = "起床闹钟";
+"data_export" = "数据导出";
+"privacy" = "隐私设置";
+"about" = "关于应用";
+"version" = "版本";
+"feedback" = "意见反馈";
+"help" = "帮助";
+
+// 时间格式
+"hours_minutes_format" = "%d小时%02d分钟";
+"time_format" = "HH:mm";
+"date_format" = "yyyy年MM月dd日";
+"weekday_format" = "EEEE";
+
+// 提示信息
+"no_sleep_records" = "暂无睡眠记录";
+"tap_to_add_record" = "点击添加您的第一条睡眠记录";
+"sleep_record_saved" = "睡眠记录已保存";
+"sleep_record_deleted" = "睡眠记录已删除";
+"goal_updated" = "目标已更新";
+"notification_scheduled" = "提醒已设置";
+
+// 错误信息
+"error_title" = "错误";
+"error_save_failed" = "保存失败，请重试";
+"error_load_failed" = "加载数据失败";
+"error_invalid_time" = "时间设置无效";
+"error_permission_denied" = "权限被拒绝";
+
+// 睡眠改善建议
+"sleep_improvement" = "睡眠改善";
+"suggestions" = "建议";
+"sleep_hygiene" = "睡眠卫生";
+"environment_tips" = "环境建议";
+"lifestyle_tips" = "生活方式建议";
+"bedtime_routine" = "就寝习惯";
+
+// 健康数据
+"heart_rate" = "心率";
+"temperature" = "温度";
+"humidity" = "湿度";
+"noise_level" = "噪音水平";
+"light_level" = "光照水平";
+
+// 单位
+"bpm" = "次/分钟";
+"celsius" = "°C";
+"percent" = "%";
+"decibel" = "dB";
+"lux" = "lux";
+
+// 新增字符串
+"sleep_times" = "睡眠时间";
+"set" = "设置";
+"summary" = "总结";
+"confirm_delete" = "确认删除";
+"delete_record_message" = "确定要删除这条睡眠记录吗？此操作不可撤销。";
+"previous_records" = "历史记录";
+"last_night_sleep" = "昨夜睡眠";
+"relaxing_tonight" = "今夜放松";
+"choose_your_companion" = "选择你的助眠伙伴";
+"4_7_8_breathing" = "4-7-8呼吸法";
+"body_scan" = "身体扫描";
+"progressive_relaxation" = "渐进式放松";
+"calming_bedtime_stories" = "舒缓的睡前故事";
+"sleep_timer" = "睡眠定时器";
+"auto_stop_sounds" = "自动停止播放音频";
+"rain" = "雨声";
+"ocean_waves" = "海浪声";
+"forest" = "森林";
+"campfire" = "篝火声";
+"thunderstorm" = "雷雨声";
+"select_duration" = "选择时长";
+"timer_description" = "定时器会在指定时间后自动停止播放音频";
+"selected_duration" = "选定时长";
+"timer_running" = "定时器运行中";
+"remaining" = "剩余";
+"timer_will_stop_sounds" = "定时器结束后会自动停止所有音频播放";
+"add_5_minutes" = "增加5分钟";
+"minutes" = "分钟";
+
+// 统计页面
+"avg_sleep_duration" = "平均睡眠时长";
+"avg_sleep_quality" = "平均睡眠质量";
+"total_records" = "记录总数";
+"no_data_available" = "暂无数据";
+"add_sleep_records_first" = "请先添加一些睡眠记录";
+"sleep_trend" = "睡眠趋势";
+"quality_distribution" = "质量分布";
+"no_chart_data" = "暂无图表数据";
+"no_quality_data" = "暂无质量数据";
+"detailed_statistics" = "详细统计";
+"best_sleep" = "最佳睡眠";
+"worst_sleep" = "最短睡眠";
+"most_common_bedtime" = "常见就寝时间";
+"avg_wake_time" = "平均起床时间";
+"consistency_score" = "规律性评分";
+"this_year" = "今年";
+"completed" = "已完成";
+
+// 目标页面
+"current_goal" = "当前目标";
+"daily_sleep_target" = "每日睡眠目标";
+"weekly_progress" = "本周进度";
+"no_sleep_goal" = "尚未设置睡眠目标";
+"set_goal_description" = "设置个人睡眠目标，建立良好的睡眠习惯";
+"achievements" = "成就";
+"consistent_sleeper" = "睡眠规律者";
+"7_days_streak" = "连续7天记录睡眠";
+"early_bird" = "早起鸟儿";
+"wake_before_7am" = "一周内5天7点前起床";
+"quality_sleeper" = "高质量睡眠者";
+"excellent_sleep_week" = "一周内5天优质睡眠";
+"goal_crusher" = "目标粉碎者";
+"30_days_goal_met" = "30天内25天达成目标";
+
+// 目标编辑
+"sleep_schedule" = "睡眠计划";
+"goal_summary" = "目标总结";
+"invalid_duration_warning" = "睡眠时长应在4-12小时之间";
+"recommendations" = "建议";
+"consistent_bedtime" = "规律就寝";
+"consistency_tip" = "每天同一时间就寝有助于调节生物钟";
+"natural_wake" = "自然醒来";
+"natural_wake_tip" = "尽量在自然光线中醒来，避免闹钟惊醒";
+"quality_over_quantity" = "质量重于数量";
+"quality_tip" = "7-8小时高质量睡眠胜过9-10小时浅睡眠";
+"goal_status" = "目标状态";
+"active_goal" = "激活目标";
+"edit_goal" = "编辑目标";
+
+// 设置页面
+"user_profile" = "用户资料";
+"tap_to_set_name" = "点击设置姓名";
+"age" = "年龄";
+"remind_when_bedtime" = "在就寝时间前提醒";
+"smart_alarm_description" = "在浅睡眠阶段智能唤醒";
+"weekly_summary_notification" = "每周发送睡眠总结";
+"app_settings" = "应用设置";
+"system" = "跟随系统";
+"light" = "浅色";
+"dark" = "深色";
+"sound_volume" = "音频音量";
+"language" = "语言";
+"chinese_simplified" = "简体中文";
+"data_management" = "数据管理";
+"sync_with_health" = "与健康应用同步";
+"delete_all_data" = "删除所有数据";
+"about_app" = "关于应用";
+"help_support" = "帮助支持";
+"confirm_delete_all" = "确认删除所有数据";
+"delete_all_data_warning" = "此操作将永久删除所有睡眠记录、目标和设置，且不可恢复。";
+
+// 导出功能
+"export_options" = "导出选项";
+"format" = "格式";
+"include_personal_data" = "包含个人数据";
+"privacy_note" = "隐私说明";
+"export_privacy_description" = "导出的数据只包含您的睡眠记录，不包含任何可识别个人身份的信息。";
+"export_data" = "导出数据";
+
+// 关于页面
+"app_description" = "Sleep AI 是一款智能睡眠助手，帮助您追踪、分析和改善睡眠质量。";
+"track_sleep_patterns" = "追踪睡眠模式";
+"relaxation_tools" = "放松助眠工具";
+"detailed_analytics" = "详细数据分析";
+"personalized_goals" = "个性化目标设置";
+"made_with_love" = "用心制作";

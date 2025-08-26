@@ -12,7 +12,10 @@ import SwiftData
 struct sleep_AiApp: App {
     var sharedModelContainer: ModelContainer = {
         let schema = Schema([
-            Item.self,
+            SleepRecord.self,
+            HeartRateData.self,
+            SleepGoal.self,
+            SleepEnvironment.self,
         ])
         let modelConfiguration = ModelConfiguration(schema: schema, isStoredInMemoryOnly: false)
 

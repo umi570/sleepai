@@ -8,54 +8,80 @@
 import SwiftUI
 import SwiftData
 
+enum MainTab: String, CaseIterable {
+    case sleepRecords = "sleep_records"
+    case assistant = "assistant"
+    case statistics = "statistics"
+    case goals = "goals"
+    case settings = "settings"
+    
+    var title: String {
+        switch self {
+        case .sleepRecords: return "tab_sleep_tracker".localized
+        case .assistant: return "tab_assistant".localized
+        case .statistics: return "tab_statistics".localized
+        case .goals: return "tab_goals".localized
+        case .settings: return "tab_settings".localized
+        }
+    }
+    
+    var systemImage: String {
+        switch self {
+        case .sleepRecords: return "bed.double.fill"
+        case .assistant: return "heart.fill"
+        case .statistics: return "chart.bar.fill"
+        case .goals: return "target"
+        case .settings: return "gearshape.fill"
+        }
+    }
+}
+
 struct ContentView: View {
-    @Environment(\.modelContext) private var modelContext
-    @Query private var items: [Item]
-
+    @State private var selectedTab: MainTab = .sleepRecords
+    
     var body: some View {
-        NavigationSplitView {
-            List {
-                ForEach(items) { item in
-                    NavigationLink {
-                        Text("Item at \(item.timestamp, format: Date.FormatStyle(date: .numeric, time: .standard))")
-                    } label: {
-                        Text(item.timestamp, format: Date.FormatStyle(date: .numeric, time: .standard))
-                    }
-                }
-                .onDelete(perform: deleteItems)
+        TabView(selection: $selectedTab) {
+            // 睡眠记录标签
+            Tab(MainTab.sleepRecords.title, 
+                systemImage: MainTab.sleepRecords.systemImage,
+                value: MainTab.sleepRecords) {
+                SleepRecordsView()
             }
-            .toolbar {
-                ToolbarItem(placement: .navigationBarTrailing) {
-                    EditButton()
-                }
-                ToolbarItem {
-                    Button(action: addItem) {
-                        Label("Add Item", systemImage: "plus")
-                    }
-                }
+            
+            // 助眠标签
+            Tab(MainTab.assistant.title,
+                systemImage: MainTab.assistant.systemImage,
+                value: MainTab.assistant) {
+                SleepAssistantView()
             }
-        } detail: {
-            Text("Select an item")
-        }
-    }
-
-    private func addItem() {
-        withAnimation {
-            let newItem = Item(timestamp: Date())
-            modelContext.insert(newItem)
-        }
-    }
-
-    private func deleteItems(offsets: IndexSet) {
-        withAnimation {
-            for index in offsets {
-                modelContext.delete(items[index])
+            
+            // 统计分析标签
+            Tab(MainTab.statistics.title,
+                systemImage: MainTab.statistics.systemImage,
+                value: MainTab.statistics) {
+                StatisticsView()
+            }
+            
+            // 目标设置标签
+            Tab(MainTab.goals.title,
+                systemImage: MainTab.goals.systemImage,
+                value: MainTab.goals) {
+                GoalsView()
+            }
+            
+            // 设置标签
+            Tab(MainTab.settings.title,
+                systemImage: MainTab.settings.systemImage,
+                value: MainTab.settings) {
+                SettingsView()
             }
         }
+        .tabViewStyle(.sidebarAdaptable)
+        .accentColor(.blue)
     }
 }
 
 #Preview {
     ContentView()
-        .modelContainer(for: Item.self, inMemory: true)
+        .modelContainer(for: SleepRecord.self, inMemory: true)
 }
