@@ -1,0 +1,54 @@
+# See https://pre-commit.com for more information
+# See https://pre-commit.com/hooks.html for more hooks
+repos:
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v4.6.0
+    hooks:
+      - id: trailing-whitespace
+      - id: end-of-file-fixer
+      - id: check-yaml
+      - id: check-added-large-files
+      - id: check-case-conflict
+      - id: check-merge-conflict
+      - id: mixed-line-ending
+      - id: check-json
+      - id: pretty-format-json
+        args: [--autofix, --no-sort-keys]
+        exclude: ^.*\.xcodeproj/
+
+  - repo: https://github.com/nicklockwood/SwiftFormat
+    rev: 0.54.7
+    hooks:
+      - id: swiftformat
+        name: SwiftFormat
+        entry: swiftformat
+        language: system
+        types: [swift]
+        exclude: ^.*\.xcodeproj/
+
+  - repo: local
+    hooks:
+      - id: swiftlint
+        name: SwiftLint
+        entry: swiftlint lint --quiet --strict
+        language: system
+        files: \.swift$
+        exclude: ^.*\.xcodeproj/
+        require_serial: true
+
+      - id: no-commit-to-branch
+        name: Don't commit to main branch
+        entry: bash -c 'if [ "$(git symbolic-ref HEAD)" == "refs/heads/main" ]; then echo "Direct commits to main branch are not allowed. Please create a feature branch."; exit 1; fi'
+        language: system
+        pass_filenames: false
+        always_run: true
+
+exclude: |
+  (?x)^(
+    .*\.xcuserstate$|
+    .*\.xcscheme$|
+    .*\.xcworkspacedata$|
+    .*UserInterfaceState\.xcuserstate$|
+    .*/xcuserdata/.*$|
+    .*\.pbxproj$
+  )
